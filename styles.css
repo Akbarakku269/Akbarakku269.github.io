@@ -1,0 +1,860 @@
+/* 
+================== GLOBAL STYLES ================== */
+/* ================== DARK MODE ================== */
+body.dark-mode {
+    background-color: #111;
+    color: #fff; /* all normal text becomes white */
+}
+
+/* Make all headings white */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+    color: #fff;
+}
+
+/* Navbar text */
+body.dark-mode .navbar,
+body.dark-mode .menu a,
+body.dark-mode #theme-toggle {
+    color: #fff;
+}
+
+/* Hero section text */
+body.dark-mode .hero,
+body.dark-mode .hero-text h1,
+body.dark-mode .hero-text h2,
+body.dark-mode .hero-text h6,
+body.dark-mode .hero-text p,
+body.dark-mode .hero .buttons a {
+    color: #151414;
+}
+
+/* Skill bars */
+body.dark-mode .skill-category,
+body.dark-mode .skill-category h3,
+body.dark-mode .skill-category span {
+    color: #fff;
+}
+
+/* Cards */
+body.dark-mode .card,
+body.dark-mode .card1,
+body.dark-mode .card2 {
+    color: #fff;
+}
+
+/* Projects and Experience */
+body.dark-mode .projects-grid .card p,
+body.dark-mode .projects-grid .card h3,
+body.dark-mode .card1 p,
+body.dark-mode .card1 h3,
+body.dark-mode .card2 p,
+body.dark-mode .card2 h3 {
+    color: #fff;
+}
+
+/* Contact Form */
+body.dark-mode #contact-form input,
+body.dark-mode #contact-form textarea {
+    color: #fff;
+}
+
+body.dark-mode #contact-form button {
+    color: #fff;
+}
+
+/* Footer */
+body.dark-mode footer,
+body.dark-mode footer a {
+    color: #fff;
+}
+
+/* Chatbot text */
+body.dark-mode .bot-msg,
+body.dark-mode .user-msg {
+    color: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #111;
+    background-color: #f9f9f9;
+    scroll-behavior: smooth;
+    transition: background 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ================== DARK MODE ================== */
+body.dark-mode {
+    background-color: #111;
+    color: #f4f4f4;
+}
+
+/* ================== NAVBAR ================== */
+.navbar {
+    position: absolute; /* important */
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 80; /* stays above image */
+    background-color:transparent; /* no background */
+    
+    
+}
+
+
+/* Menu links stay on the left */
+.navbar .menu a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Push logo to the right */
+.navbar .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-right: auto; /* pushes logo to end */
+}
+.navbar a,
+.navbar .logo {
+    color: white;
+}
+
+/* Letter M in a different color */
+.navbar .logo .letter-m {
+    color: #06a0d8; /* blue */
+}
+
+/* Letter A in a different color */
+.navbar .logo .letter-a {
+    color: orange;
+}
+
+
+/* Navbar links default color (light on dark background) */
+.navbar .menu a,
+#theme-toggle {
+    color: #121010;
+    transition: color 0.3s;
+}
+
+/* Hamburger bars */
+.hamburger span {
+    background-color: #fff; /* keep bars visible on black background */
+}
+
+
+.navbar .menu a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #111;
+}
+/* ================== Dark Mode Toggle ================== */
+#theme-toggle {
+    position: fixed;      /* always visible */
+    top: 20px;            /* distance from top */
+    right: 20px;           /* distance from left */
+    z-index: 2000;        /* above everything */
+    background-color: #111;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-size: 1.2em;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+/* Navbar container */
+.mainbar {
+    position: fixed;      /* stays on top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;         /* adjust height */
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* logo left, toggle right */
+    padding: 0 20px;
+    z-index: 2000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 2em;        /* bigger size */
+    color: #06a0d8;
+    cursor: pointer;
+}
+
+/* Letters individual styling if needed */
+.logo .letter-m { color: #06a0d8; }
+.logo .letter-a { color: orange; }
+
+
+#theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+/* Light Mode adjustments when toggled */
+body.dark-mode #theme-toggle {
+    background-color: #f4f4f4;
+    color: #111;
+}
+
+
+
+/* Hamburger hidden on desktop */
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: flex; /* show hamburger */
+    }
+
+    .menu {
+        position: absolute;
+        top: 65px; /* below navbar */
+        right: 0;
+        width: 200px;
+        background-color: #fff;
+        flex-direction: column;
+        display: none; /* hidden initially */
+        padding: 15px;
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        z-index: 1000; /* make sure menu is on top */
+    }
+
+    /* SHOW menu when toggled */
+    .menu.show {
+        display: flex;
+    }
+
+    .menu a {
+        margin: 10px 0;
+    }
+}
+
+
+.hamburger span {
+    height: 3px;
+    width: 25px;
+    background-color: #111;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* ================== MOBILE ================== */
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: flex; /* show hamburger */
+    }
+
+    .menu {
+        position: absolute;
+        top: 65px; /* below navbar */
+        right: 0;
+        width: 200px;
+        background-color: #343232;
+        flex-direction: column;
+        display: none; /* hidden initially */
+        padding: 15px;
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .menu.show {
+        display: flex; /* show menu when toggled */
+    }
+
+    .menu a {
+        margin: 10px 0;
+    }
+}
+
+/* Hamburger animation when open */
+.hamburger.open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+
+/* ================== HERO SECTION ================== */
+/* Hero card overall */
+/* Container to hold both cards */
+/* Container for two-column card */
+.hero {
+    display: flex;
+    flex-direction: column;       /* stack content vertically */
+    justify-content: center;      /* center vertically */
+    align-items: center;          /* center horizontally */
+    min-height: 100vh;            /* full viewport height */
+    padding: 100px 20px 50px 20px; /* top, right, bottom, left */
+    background-color: #f9f9f9;
+}
+
+
+.hero-card-two-columns {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;   /* controls overall width */
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 40px rgba(0,0,0,0.3);
+    position: relative; /* required for absolute navbar */
+
+
+}
+
+
+/* Left content card */
+.hero-content-card {
+    flex: 1;
+    padding: 50px;
+    background-color: #fff; /* light mode default */
+    color: #111;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Right image card */
+.hero-image-card {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Overlay on image */
+.hero-image-card .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+.hero-content-card .buttons a {
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 10px;
+    background-color: #06a0d8;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-content-card .buttons a:hover {
+    background-color: orange;
+}
+
+/* Dark mode support */
+body.dark-mode .hero-card-two-columns {
+    box-shadow: 0 5px 40px rgba(255,255,255,0.1);
+}
+
+body.dark-mode .hero-content-card {
+    background-color: #222; /* dark background */
+    color: #f4f4f4;          /* light text */
+}
+
+body.dark-mode .hero-content-card .buttons a {
+    background-color: #06a0d8;
+    color: #fff;
+}
+
+body.dark-mode .hero-content-card .buttons a:hover {
+    background-color: orange;
+}
+
+/* Responsive: stack on small screens */
+@media screen and (max-width: 900px) {
+    .hero-card-two-columns {
+        flex-direction: column;
+    }
+
+    .hero-image-card,
+    .hero-content-card {
+        flex: unset;
+        width: 100%;
+    }
+}
+@media (max-width: 480px) {
+    .hero {
+        padding-top: 80px; /* slightly less on mobile */
+    }
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1; /* above overlay */
+    padding: 40px;
+    max-width: 700px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.hero .buttons a {
+    display: inline-block;
+    margin-right: 15px;
+    background-color: #06a0d8;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.hero .buttons a:hover {
+    background-color: orange;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1; /* above overlay */
+    max-width: 700px;
+    text-align: left;
+}
+
+
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    color: #fff;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin: 10px 0;
+}
+
+.hero-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.hero .buttons a {
+    display: inline-block;
+    margin-right: 15px;
+    background-color: #06a0d8;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.hero .buttons a:hover {
+    background-color: orange;
+}
+
+/* ================== SECTIONS ================== */
+section {
+    padding: 80px 50px;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #06a0d8;
+}
+
+section p {
+    font-size: 1rem;
+    text-align: justify;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+}
+
+/* ================== SKILLS ================== */
+.skills-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.skill-category {
+    flex: 1 1 300px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    transition: background 0.2s;
+}
+
+body.dark-mode .skill-category {
+    background-color: #222;
+}
+
+.skill-category h3 {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.skill-list {
+    display: none;
+}
+
+.skill {
+    margin-bottom: 12px;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.skill .bar {
+    width: 100%;
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+body.dark-mode .skill .bar {
+    background-color: #444;
+}
+
+.skill .bar div {
+    height: 100%;
+    background-color: #06a0d8;
+    border-radius: 20px;
+}
+
+/* ================== PROJECTS ================== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+body.dark-mode .card {
+    background-color: #222;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 0.9rem;
+}
+
+/* ================== EXPERIENCE & EDUCATION ================== */
+.card1, .card2 {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+body.dark-mode .card1, body.dark-mode .card2 {
+    background-color: #222;
+}
+
+.card-logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    
+}/* ================== EXPERIENCE CARDS ================== */
+.card1 {
+    display: flex;
+    flex-direction: column; /* stack logo above text */
+    align-items: center;    /* center everything horizontally */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;     /* center the text */
+}
+
+body.dark-mode .card1 {
+    background-color: #222;
+    color: #fff;
+}
+
+/* Center the logo and set size */
+.card1 .card-logo img {
+    width: 100px;   /* adjust size as needed */
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 15px;  /* spacing between logo and text */
+}
+
+/* ================== EDUCATION LOGO CENTER ================== */
+.card2 {
+    display: flex;
+    flex-direction: column; /* stack logo above text */
+    align-items: center;    /* center everything horizontally */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;     /* center text */
+}
+
+body.dark-mode .card2 {
+    background-color: #222;
+    color: #fff;
+}
+
+.card2 .card-logo img {
+    width: 100px;   /* adjust size as needed */
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 15px; /* space between logo and text */
+}
+
+/* ================== CONTACT FORM ================== */
+.contact-form-container {
+    display: flex;
+    justify-content: center;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    gap: 15px;
+}
+
+#contact-form input, #contact-form textarea, #contact-form button {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+body.dark-mode #contact-form input, 
+body.dark-mode #contact-form textarea {
+    background-color: #222;
+    border-color: #555;
+    color: #f4f4f4;
+}
+
+#contact-form input:focus, #contact-form textarea:focus {
+    border-color: #06a0d8;
+    outline: none;
+}
+
+#contact-form button {
+    background-color: #06a0d8;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: orange;
+}
+
+/* ================== Footer ================== */
+footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;   /* stack logos above text */
+    align-items: center;      /* center horizontally */
+    justify-content: center;
+    width: 100%;
+    
+}
+
+/* Social links styling */
+footer .social-links {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;          /* wrap on smaller screens */
+    justify-content: center;  /* center icons */
+}
+
+footer .social-links a img {
+    width: 35px;
+    height: 35px;
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+}
+
+footer .social-links a img:hover {
+    transform: scale(1.2);
+}
+
+/* Footer text */
+footer .copyright {
+    font-size: 0.9em;
+    color: #aaa;
+}
+
+/* ================== Page layout ================== */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Make main content push footer down if short */
+main {
+    flex: 1;
+}
+
+/* ================== Responsive ================== */
+@media (max-width: 480px) {
+    footer .social-links a img {
+        width: 28px;
+        height: 28px;
+        margin: 0 6px;
+    }
+
+    footer {
+        padding: 30px 10px;
+    }
+}
+
+
+
+/* ================== RESPONSIVE ================== */
+@media screen and (max-width: 992px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    .hero {
+        padding-left: 30px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .skills-wrapper {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero {
+        padding-left: 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero h2 {
+        font-size: 1rem;
+    }
+}
+

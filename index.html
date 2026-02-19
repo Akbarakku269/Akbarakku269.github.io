@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Myportfolio</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Muhammed Akbar MMK - AI/ML Specialist & Full Stack Developer Portfolio">
+  <meta name="keywords" content="AI Engineer, Machine Learning, Java Developer, Full Stack Developer, Portfolio">
+  <meta name="author" content="Muhammed Akbar MMK">
+  
+  <!-- AOS Animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-p5MZxg9b7Nxq7TlpQ+Oq0fykI2R0vZWmWkJ4m1eHg94zJ5/0nLniR3A8K7tqvK3NjVnNHXsdwCW5EkzFdvI1Rw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-p5MZxg9b7Nxq7TlpQ+Oq0fykI2R0vZWmWkJ4m1eHg94zJ5/0nLniR3A8K7tqvK3NjVnNHXsdwCW5EkzFdvI1Rw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.emailjs.com/sdk/3.2/email.min.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+    <nav class="mainbar">
+    <div class="logo">
+        <span class="letter-m">M</span><span class="letter-a">A</span>
+    </div>
+    <!-- Hamburger button -->
+    <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <button id="theme-toggle">🌙</button>
+</nav>
+   
+
+
+
+<header class="hero">
+  <div class="hero-card-two-columns">
+    <nav class="navbar">
+      <div class="logo">
+        <span class="letter-m">M</span><span class="letter-a">A</span>
+    </div>
+     <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+    <!-- Left: Content Card -->
+    <div class="hero-content-card">
+      <h6>HELLO WELCOME TO MY <span style="color:orange;">WORLD</span></h6>
+      <h1>Hi, I'm <span style="color:#06a0d8;">Muhammed Akbar</span></h1>
+      <h2>a AI/ML Specialist & Full Stack Developer</h2>
+      <p>A passionate developer building intelligent, scalable, and user-centric applications.</p>
+
+      <h3>Skills & Expertise</h3>
+      <ul>
+        <li>Java, JavaScript, Angular</li>
+        <li>AI & Machine Learning</li>
+        <li>Full Stack Web Development</li>
+        <li>Cloud & DevOps</li>
+      </ul>
+
+      <div class="buttons">
+        <a href="#projects">View Projects</a>
+        <a href="#contact">Contact Me</a>
+        <a href="https://drive.google.com/file/d/1pPvS2erDBHplGl39J6c-1PORWrRPkIq4/view?usp=drive_link" download>
+          Download Resume
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Image Card -->
+    <div class="hero-image-card">
+      <img src="photo_2026-02-16_10-08-50.jpg" alt="Hero Image">
+      <div class="hero-overlay"></div>
+    </div>
+  </div>
+</header>
+
+
+
+
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+    <br>
+    <h2>About Me</h2>
+    <p>
+       I am Muhammed Akbar MMK, an AI/ML Specialist and Java Full Stack Developer with experience in building intelligent, scalable, and user-friendly applications. I am passionate about Artificial Intelligence, Machine Learning, and Web Development, and I enjoy solving complex problems using Python, Java, Spring Boot, Angular, and modern data technologies. I have worked on projects ranging from AI chatbots to traffic sign detection systems and student management applications. My goal is to combine technical expertise with innovative solutions to make a meaningful impact in technology and real-world applications.
+Throughout my career and training, I have gained hands-on experience in designing and implementing end-to-end solutions, including data preprocessing, model training, RESTful API development, and front-end dashboards. I take pride in writing efficient, maintainable code and optimizing performance across both software and data layers.
+I thrive in collaborative environments, having worked in Agile teams to deliver projects under tight deadlines while maintaining high-quality standards. I enjoy continuous learning and staying updated with the latest trends in AI, machine learning, and full-stack development, applying new techniques to enhance project outcomes.
+Looking forward, I aim to contribute to innovative projects that leverage AI and full-stack technologies to solve practical problems, improve user experiences, and drive business value. I am eager to take on challenging opportunities that allow me to grow as a developer while making a tangible impact.
+    </p>
+</section>
+
+<!-- ================== SKILLS ================== -->
+<section id="skills" data-aos="fade-up">
+  <h2>Skills</h2>
+
+  <div class="skills-wrapper">
+
+   <!-- Programming -->
+<div class="skill-category">
+  <h3 onclick="toggleSkills(event)">
+    💻 Programming Languages <span class="arrow">▼</span>
+  </h3>
+  <div class="skill-list">
+    <div class="skill">
+      <span>Java</span>
+      <div class="bar"><div style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Python</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <span>JavaScript</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>TypeScript</span>
+      <div class="bar"><div style="width:75%"></div></div>
+    </div>
+    <div class="skill">
+      <span>C++</span>
+      <div class="bar"><div style="width:70%"></div></div>
+    </div>
+    <div class="skill">
+      <span>SQL / MySQL</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>R</span>
+      <div class="bar"><div style="width:65%"></div></div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Frontend -->
+<div class="skill-category">
+  <h3 onclick="toggleSkills(event)">
+    🎨 Frontend <span class="arrow">▼</span>
+  </h3>
+  <div class="skill-list">
+    <div class="skill">
+      <span>Angular</span>
+      <div class="bar"><div style="width:88%"></div></div>
+    </div>
+    <div class="skill">
+      <span>React</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Vue.js</span>
+      <div class="bar"><div style="width:75%"></div></div>
+    </div>
+    <div class="skill">
+      <span>HTML5</span>
+      <div class="bar"><div style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+      <span>CSS3</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Bootstrap</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Tailwind CSS</span>
+      <div class="bar"><div style="width:75%"></div></div>
+    </div>
+    <div class="skill">
+      <span>TypeScript</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>JavaScript (ES6+)</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+  </div>
+</div>
+
+
+   <!-- Backend -->
+<div class="skill-category">
+  <h3 onclick="toggleSkills(event)">
+    ⚙️ Backend <span class="arrow">▼</span>
+  </h3>
+  <div class="skill-list">
+    <div class="skill">
+      <span>Spring Boot</span>
+      <div class="bar"><div style="width:88%"></div></div>
+    </div>
+    <div class="skill">
+      <span>REST APIs</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <span>JWT Authentication</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Microservices Architecture</span>
+      <div class="bar"><div style="width:75%"></div></div>
+    </div>
+    <div class="skill">
+      <span>GraphQL</span>
+      <div class="bar"><div style="width:70%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Docker & Containerization</span>
+      <div class="bar"><div style="width:70%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Database Management (MySQL / PostgreSQL)</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Cloud (AWS / GCP)</span>
+      <div class="bar"><div style="width:65%"></div></div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- AI & Machine Learning -->
+   <div class="skill-category">
+  <h3 onclick="toggleSkills(event)">
+    🤖 AI & Machine Learning <span class="arrow">▼</span>
+  </h3>
+  <div class="skill-list">
+    <!-- Modern AI Skills First -->
+    <div class="skill">
+      <span>LLM (Large Language Models)</span>
+      <div class="bar"><div style="width:75%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Generative AI / GANs</span>
+      <div class="bar"><div style="width:65%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Transformers / Attention Models</span>
+      <div class="bar"><div style="width:70%"></div></div>
+    </div>
+
+    <!-- Core AI / ML Skills -->
+    <div class="skill">
+      <span>Machine Learning</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Deep Learning</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>NLP</span>
+      <div class="bar"><div style="width:78%"></div></div>
+    </div>
+    <div class="skill">
+      <span>TensorFlow / PyTorch</span>
+      <div class="bar"><div style="width:75%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Computer Vision (OpenCV)</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Scikit-learn</span>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Keras</span>
+      <div class="bar"><div style="width:78%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Pandas & NumPy</span>
+      <div class="bar"><div style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Reinforcement Learning</span>
+      <div class="bar"><div style="width:70%"></div></div>
+    </div>
+  </div>
+</div>
+
+
+  </div>
+<script>
+function toggleSkills(event) {
+  const title = event.currentTarget;
+  const list = title.nextElementSibling;
+
+  // Toggle display
+  if (list.style.display === "block") {
+    list.style.display = "none";
+  } else {
+    list.style.display = "block";
+  }
+
+  // Rotate arrow
+  const arrow = title.querySelector(".arrow");
+  if (arrow) {
+    arrow.style.transform =
+      arrow.style.transform === "rotate(180deg)"
+        ? "rotate(0deg)"
+        : "rotate(180deg)";
+  }
+}
+</script>
+
+
+<!-- PROJECTS -->
+<section id="projects" data-aos="fade-up">
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+    <!-- Student Management System -->
+    <div class="card" data-aos="fade-up" data-aos-delay="100">
+      <i class="fas fa-user-graduate fa-2x theme-color"></i>
+      <h3>Student Management System</h3>
+      <p><i class="fab fa-angular"></i> Angular, <i class="fas fa-server"></i> Spring Boot, <i class="fas fa-database"></i> MySQL, <i class="fas fa-key"></i> JWT</p>
+       <p>
+      Developed a full-stack Student Management System managing 500+ students with secure role-based access control using JWT authentication. Built RESTful APIs for student records, attendance, and grade management, integrated PDF report generation, optimized MySQL queries to improve performance, and designed a responsive Angular dashboard for administrators and teachers.
+    </p>
+    </div>
+
+    <!-- Traffic Sign Detection -->
+    <div class="card" data-aos="fade-up" data-aos-delay="200">
+      <i class="fas fa-traffic-light fa-2x theme-color"></i>
+      <h3>Traffic Sign Detection</h3>
+      <p><i class="fab fa-python"></i> Python, <i class="fas fa-camera"></i> OpenCV, <i class="fas fa-robot"></i> Machine Learning</p>
+      <p>
+    Developed a real-time traffic sign detection system using Python and OpenCV, achieving 92% accuracy through machine learning algorithms. Implemented image preprocessing, feature extraction, and model training to accurately classify traffic signs, and optimized the system for live camera feed processing with minimal latency.
+  </p>
+    </div>
+
+    <!-- AI Chatbot -->
+    <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <i class="fas fa-robot fa-2x theme-color"></i>
+      <h3>AI Chatbot</h3>
+      <p><i class="fab fa-python"></i> Python, <i class="fas fa-brain"></i> NLTK, Scikit-learn</p>
+      <p>
+    Developed an NLP-based AI chatbot using Python, NLTK, and Scikit-learn to deliver automated and intelligent responses. Implemented text preprocessing, tokenization, and intent classification using machine learning models, enabling accurate query understanding and real-time conversational interaction for users.
+  </p>
+    </div>
+
+    <!-- Smart Surveillance System -->
+    <div class="card" data-aos="fade-up" data-aos-delay="400">
+      <i class="fas fa-video fa-2x theme-color"></i>
+      <h3>Smart Surveillance System</h3>
+      <p><i class="fab fa-python"></i> Python, <i class="fas fa-camera"></i> OpenCV, <i class="fas fa-brain"></i> PyTorch, Pretrained YOLO, Streamlit</p>
+      <p>
+    Developed a real-time smart surveillance system using Python, OpenCV, and PyTorch with a pretrained YOLO model to detect and count people from live video streams. Implemented deep learning-based object detection for high-accuracy monitoring, integrated automated alerts for overcrowding scenarios, and deployed an interactive Streamlit dashboard for real-time visualization and analytics.
+  </p>
+    </div>
+
+    <!-- Login and Registration System -->
+    <div class="card" data-aos="fade-up" data-aos-delay="500">
+      <i class="fas fa-sign-in-alt fa-2x theme-color"></i>
+      <h3>Login and Registration System</h3>
+      <p><i class="fab fa-java"></i> Java, <i class="fas fa-server"></i> Spring Boot, Spring MVC, Spring Data JPA, <i class="fas fa-database"></i> MySQL, <i class="fab fa-html5"></i> HTML, <i class="fab fa-css3-alt"></i> CSS, <i class="fab fa-bootstrap"></i> Bootstrap, RESTful APIs</p>
+       <p>
+    Developed a full-stack login and registration system using Java and Spring Boot with a responsive HTML, CSS, and Bootstrap frontend. Implemented secure user registration, login, and session management with role-based authentication, and built RESTful APIs for protected resource access, ensuring a user-friendly and secure experience.
+  </p>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- EXPERIENCE -->
+<section id="experience" data-aos="fade-up">
+    <h2>Experience</h2>
+    <div class="card1">
+        <div class="card-logo"><img src="https://www.qisacademy.com/assets/images/quest.png" alt="Java Full Stack Developer Trainee"></div>
+        <h3>Java Full Stack Developer Trainee – Quest Innovative Solutions Pvt. Ltd., Kerala, India | March 2024 – May 2025</h3>
+        <p>
+Developed scalable web applications using Java, Spring Boot, and Angular, improving system performance by 30% and building RESTful APIs handling 1,000+ daily requests. Designed optimized MySQL database schemas, implemented JWT-based authentication with role-based access control, and integrated third-party APIs for extended functionality. Collaborated in a 6-member Agile team to refactor code, conduct unit testing, and reduce production bugs, while documenting processes and contributing to faster feature delivery.</p>
+    </div>
+    <div class="card1">
+        <div class="card-logo"><img src="https://learnerspoint.org/_next/image?url=https%3A%2F%2Fd3v381xb6gm5e.cloudfront.net%2Fmedia%2Fmedium_logo_10_1_1_0222533fa3.png&w=256&q=75" alt="AI/ML Specialist Trainee"></div>
+        <h3>Artificial Intelligence and Machine Learning – Learners Point Academy, Dubai | November 2025 – January 2026</h3>
+        <p>
+Completed an intensive training program focused on Artificial Intelligence and Machine Learning concepts, including supervised and unsupervised learning, neural networks, and deep learning. Gained hands-on experience with Python, NumPy, Pandas, Scikit-learn, and TensorFlow for building predictive models and data-driven solutions.
+Worked on practical projects involving image recognition, natural language processing, and real-time data analysis, applying algorithms such as decision trees, SVM, and convolutional neural networks. Developed a strong understanding of data preprocessing, feature engineering, model evaluation, and performance optimization techniques.
+Collaborated in team-based exercises to solve real-world problems, implemented end-to-end machine learning pipelines, and presented project outcomes with visualizations and insights. Enhanced problem-solving skills and gained exposure to industry-standard AI/ML practices and tools.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" data-aos="fade-up">
+    <h2>Education</h2>
+    <div class="card2">
+        <div class="card-logo">
+            <img   src="https://www.yenepoya.edu.in/img/yenepoya-university-logo-01-01-01.svg"  alt="Yenepoya University Logo">
+        </div>
+        <h3>Bachelor's in Computer Applications (BCA)</h3>
+        <p><strong>Specialization:</strong> Robotics, Machine Learning, Artificial Intelligence</p>
+        <p>This is a full-time three-year degree course focusing on programming, mathematics, physics, and circuit design. Advanced topics include Robotics, Embedded Programming, AI, NLP, and ML.</p>
+        <p>Students gain practical experience in: 
+            <ul>
+                <li>Robotics and Industrial Automation</li>
+                <li>Machine Learning and Deep Learning</li>
+                <li>Software Engineering and Database Management</li>
+                <li>AI and ML Projects and Research</li>
+            </ul>
+        </p>
+        <p>Career opportunities: Robotics Engineer, AI/ML Specialist, Research Scientist, Software Developer in public/private sectors.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" data-aos="fade-up">
+    <h2>Contact</h2>
+    <p style="text-align:center; margin-bottom:20px;">
+        Fill out the form below or reach me directly at <strong>+971 508910562</strong>
+    </p>
+    <div class="contact-form-container">
+        <form id="contact-form" 
+              action="https://formsubmit.co/muhammedakbarakku905@gmail.com" method="POST">
+            
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            
+            <!-- Redirect to your thank-you page -->
+            
+            
+            <!-- Disable captcha -->
+            <input type="hidden" name="_captcha" value="false">
+            
+            <button type="submit">Send Message</button>
+        </form>
+         <input type="hidden" name="_next" value="thankyou.html">
+    </div>
+</section>
+
+
+
+
+
+<script>
+// ================== AOS Initialization ==================
+AOS.init({ duration: 1000 });
+
+// ================== DARK / LIGHT MODE ==================
+const themeToggle = document.getElementById('theme-toggle');
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode'); // toggle dark mode
+
+    // Change button icon
+    themeToggle.textContent = document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
+  });
+}
+
+// ================== MOBILE NAVBAR ==================
+const hamburger = document.querySelector(".hamburger");
+const menu = document.querySelector(".menu");
+
+if (hamburger && menu) {
+  // Hamburger click: toggle menu
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("open"); // animate hamburger icon
+    menu.classList.toggle("show");      // show/hide menu
+  });
+
+  // Smooth scrolling for menu links
+  document.querySelectorAll('.menu a').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      const targetId = this.getAttribute('href');
+
+      if (targetId === "#home") {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      } else {
+        const target = document.querySelector(targetId);
+        if (target) {
+          target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+        }
+      }
+
+      // Close mobile menu after clicking
+      menu.classList.remove('show');
+      hamburger.classList.remove('open');
+    });
+  });
+}
+</script>
+
+
+
+
+
+<!-- Floating Chatbot -->
+<style>
+/* Floating Chatbot */
+#chatbot-widget {
+    position: fixed;   /* stays while scrolling */
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    max-width: 90%;    /* mobile-friendly */
+    font-family: 'Segoe UI', sans-serif;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* Header */
+#chatbot-header {
+    background: #111;
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Dark mode */
+body.dark-mode #chatbot-header {
+    background: #f4f4f4;
+    color: #111;
+}
+
+/* Body */
+#chatbot-body {
+    display: none;  /* hidden by default */
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #ccc;
+}
+
+body.dark-mode #chatbot-body {
+    background: #222;
+    color: #f4f4f4;
+    border-color: #555;
+}
+
+/* Chat window scrolls from top */
+#chat-window {
+    height: 250px;
+    overflow-y: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column-reverse;  /* newest messages at bottom */
+}
+
+/* Input area */
+.chatbot-input-area {
+    display: flex;
+    border-top: 1px solid #ccc;
+}
+
+body.dark-mode .chatbot-input-area {
+    border-color: #555;
+}
+
+#chatbot-input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 0.9em;
+    background: #f9f9f9;
+}
+
+body.dark-mode #chatbot-input {
+    background: #444;
+    color: #f4f4f4;
+}
+
+#chatbot-send {
+    background: #111;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+body.dark-mode #chatbot-send {
+    background: #f4f4f4;
+    color: #111;
+}
+
+#chatbot-send:hover {
+    opacity: 0.8;
+}
+
+/* Messages */
+.chatbot-message {
+    margin-bottom: 10px;
+    padding: 18px 10px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+.user-msg {
+    background: #111;
+    color: #fff;
+    margin-left: auto;
+    text-align: right;
+}
+
+body.dark-mode .user-msg {
+    background: #f4f4f4;
+    color: #111;
+}
+
+.bot-msg {
+    background: #e0e0e0;
+    color: #111;
+    margin-right: auto;
+}
+
+body.dark-mode .bot-msg {
+    background: #333;
+    color: #f4f4f4;
+}
+
+//* Mobile */
+@media (max-width: 480px) {
+    #chatbot-widget {
+        width: 90%;
+        right: 5%;
+        bottom: 10px;
+    }
+    #chat-window {
+        height: 200px;
+    }
+    #chatbot-input {
+        font-size: 0.8em;
+        padding: 12px;
+    }
+    #chatbot-send {
+        padding: 12px 10px;
+    }
+}
+
+</style>
+
+<div id="chatbot-widget">
+    <div id="chatbot-header">💬 Chat with Me</div>
+    <div id="chatbot-body">
+        <div id="chat-window"></div>
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Type a message...">
+            <button id="chatbot-send">Send</button>
+        </div>
+    </div>
+</div>
+
+<script>
+const chatbotHeader = document.getElementById('chatbot-header');
+const chatbotBody = document.getElementById('chatbot-body');
+const chatWindow = document.getElementById('chat-window');
+const chatInput = document.getElementById('chatbot-input');
+const chatSend = document.getElementById('chatbot-send');
+
+// Toggle chat visibility
+chatbotHeader.addEventListener('click', () => {
+    if (chatbotBody.style.display === 'flex') {
+        chatbotBody.style.display = 'none';
+    } else {
+        chatbotBody.style.display = 'flex';
+        chatWindow.scrollTop = 0; // show top (oldest) messages first
+    }
+});
+
+// Add message to chat
+function addMessage(text, sender) {
+    const msg = document.createElement('div');
+    msg.classList.add('chatbot-message', sender);
+
+    const messageText = document.createElement('span');
+    messageText.textContent = text;
+    msg.appendChild(messageText);
+
+    const time = document.createElement('span');
+    time.classList.add('timestamp');
+    const now = new Date();
+    time.textContent = `${now.getHours().toString().padStart(2,'0')}:${now.getMinutes().toString().padStart(2,'0')}`;
+    msg.appendChild(time);
+
+    chatWindow.prepend(msg); // prepend ensures oldest messages are on top
+}
+
+// Show typing indicator
+function showTypingIndicator(){
+    const typing = document.createElement('div');
+    typing.classList.add('chatbot-message', 'bot-msg', 'typing');
+    typing.innerHTML = '<div class="typing-indicator"><span></span><span></span><span></span></div>';
+    chatWindow.prepend(typing);
+    return typing;
+}
+
+// Send message logic
+function sendMessage(){
+    const msg = chatInput.value.trim();
+    if(!msg) return;
+
+    addMessage(msg, 'user-msg');
+    chatInput.value = '';
+
+    const typingIndicator = showTypingIndicator();
+
+    setTimeout(() => {
+        chatWindow.removeChild(typingIndicator);
+        addMessage(botReply(msg), 'bot-msg');
+    }, 1000 + Math.random() * 1000);
+}
+
+// Bot responses
+function botReply(msg){
+    const text = msg.toLowerCase();
+    if(text.includes("hello") || text.includes("hi") || text.includes("hey")) 
+        return "Hello! I'm Muhammed Akbar, an AI/ML Specialist and Full Stack Developer. How can I help you today?";
+    if(text.includes("about") || text.includes("who is akbar")) 
+        return `I am Muhammed Akbar MMK, an AI/ML Specialist and Full Stack Developer based in Dubai, UAE.
+I build intelligent, scalable, and user-friendly applications using Python, Java, Spring Boot, Angular, and modern data technologies.
+I have worked on projects like AI chatbots, Traffic Sign Detection systems, Smart Surveillance, and Student Management Systems.
+You can contact me at +971 508910562 or muhammedakbarakku905@gmail.com.`;
+    if(text.includes("skills")) 
+        return "My key skills include: Java, Python, Angular, Spring Boot, AI, ML, Deep Learning, NLP, TensorFlow, PyTorch, MySQL, and AWS.";
+    if(text.includes("projects")) 
+        return "I have worked on projects such as: Student Management System, Traffic Sign Detection, AI Chatbot, Smart Surveillance, Login/Registration Systems.";
+    if(text.includes("experience")) 
+        return "I have experience as a Java Full Stack Developer Trainee and AI/ML Specialist Trainee.";
+    if(text.includes("education")) 
+        return "I completed my BCA with a focus on Robotics, ML, and AI from Yenepoya University.";
+    if(text.includes("contact") || text.includes("phone") || text.includes("number")) 
+        return "Reach me at +971 508910562 or muhammedakbarakku905@gmail.com.";
+    if(text.includes("resume") || text.includes("cv")) 
+        return "You can download my resume from the provided link.";
+    if(text.includes("location")) 
+        return "I am currently based in Dubai, United Arab Emirates.";
+    return "I am a personal assistant bot. Ask me about skills, projects, experience, education, contact, or resume.";
+}
+
+// Event listeners
+chatSend.addEventListener('click', sendMessage);
+chatInput.addEventListener('keypress', e => { if(e.key === 'Enter') sendMessage(); });
+</script>
+
+
+
+
+</script>
+
+
+<!-- ================== FOOTER ================== -->
+<footer>
+  <div class="social-links">
+    <a href="https://www.instagram.com/mhd_akbar269" target="_blank" aria-label="Instagram">
+      <img src="https://cdn-icons-png.flaticon.com/128/4138/4138124.png" alt="Instagram">
+    </a>
+    <a href="https://wa.me/971508910562" target="_blank" aria-label="WhatsApp">
+      <img src="https://cdn-icons-png.flaticon.com/128/5968/5968841.png" alt="WhatsApp">
+    </a>
+    <a href="https://www.facebook.com/yourprofile" target="_blank" aria-label="Facebook">
+      <img src="https://cdn-icons-png.flaticon.com/128/2504/2504903.png" alt="Facebook">
+    </a>
+    <a href="https://linkedin.com/in/muhammed-akbar-mmk-93a8ab374" target="_blank" aria-label="LinkedIn">
+      <img src="https://cdn-icons-png.flaticon.com/128/2504/2504923.png" alt="LinkedIn">
+    </a>
+  </div>
+
+  <div class="copyright">
+    &copy; 2026 Muhammed Akbar MMK. All rights reserved.
+  </div>
+</body>
+</html>
