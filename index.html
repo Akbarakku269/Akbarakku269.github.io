@@ -424,32 +424,37 @@ Collaborated in team-based exercises to solve real-world problems, implemented e
         <p>Career opportunities: Robotics Engineer, AI/ML Specialist, Research Scientist, Software Developer in public/private sectors.</p>
     </div>
 </section>
-
 <!-- CONTACT -->
 <section id="contact" data-aos="fade-up">
     <h2>Contact</h2>
+
     <p style="text-align:center; margin-bottom:20px;">
         Fill out the form below or reach me directly at <strong>+971 508910562</strong>
     </p>
+
     <div class="contact-form-container">
         <form id="contact-form" 
-              action="https://formsubmit.co/muhammedakbarakku905@gmail.com" method="POST">
+              action="https://formsubmit.co/muhammedakbarakku905@gmail.com" 
+              method="POST">
             
             <input type="text" name="name" placeholder="Your Name" required>
+            
             <input type="email" name="email" placeholder="Your Email" required>
-            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
             
-            <!-- Redirect to your thank-you page -->
-            
-            
+            <textarea name="message" rows="5" 
+                      placeholder="Your Message" required></textarea>
+
+            <!-- Redirect after submit -->
+            <input type="hidden" name="_next" value="https://Akbarakku269.github.io/thankyou.html">
+
             <!-- Disable captcha -->
             <input type="hidden" name="_captcha" value="false">
-            
+
             <button type="submit">Send Message</button>
         </form>
-         <input type="hidden" name="_next" value="thankyou.html">
     </div>
 </section>
+
 
 
 
